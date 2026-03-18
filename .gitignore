@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+personal-notes/
+
+# Frontend build output
+frontend/.next
+
+# Backend build output
+backend/dist
+
